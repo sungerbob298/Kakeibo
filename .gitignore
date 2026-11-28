@@ -1,0 +1,23 @@
+# Gradle ve derleme çıktıları
+.gradle/
+build/
+app/build/
+/captures
+
+# Bilgisayara özel ayarlar (SDK yolu vb.) – paylaşılmamalı
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+.DS_Store
+
+# İmzalama anahtarları ve gizli dosyalar
+*.jks
+*.keystore
+keystore.properties
+
+# Loglar / geçici dosyalar
+*.log
+*.apk
+*.aab
